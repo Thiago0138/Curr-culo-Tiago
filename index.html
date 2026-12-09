@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=12" />
+  <link rel="stylesheet" href="/styles.css?v=13" />
 </head>
 <body>
   <header class="nav" id="top">
@@ -20,6 +20,7 @@
     <nav class="nav-links" aria-label="Principal">
       <a href="#sobre" data-i18n="nav.about">Sobre</a>
       <a href="#khora">Khora</a>
+      <a href="#servicos" data-i18n="nav.services">Serviços</a>
       <a href="#percurso" data-i18n="nav.experience">Percurso</a>
       <a href="#contacto" data-i18n="nav.contact">Contacto</a>
     </nav>
@@ -35,13 +36,14 @@
         <p class="lede" data-i18n="hero.lede">Marketeer com 5 anos de experiência e mestrado em Gestão de Marketing. Tenho a minha própria marca: a Khora, uma marca portuguesa de streetwear ligada à música eletrónica.</p>
         <div class="cta">
           <a class="btn primary" href="#contacto" data-i18n="hero.cta1">Falar comigo</a>
+          <a class="btn ghost" href="#servicos" data-i18n="hero.cta2">Ver serviços</a>
         </div>
       </div>
       <figure class="hero-photo reveal">
         <img src="/assets/tiago.jpg" alt="Retrato de Tiago Gonçalves" width="720" height="900" />
         <figcaption>
           <span class="dot"></span>
-          <span data-i18n="hero.status">Co-fundador @ Khora Clothing</span>
+          <span data-i18n="hero.status">Disponível para freelance</span>
         </figcaption>
       </figure>
     </section>
@@ -95,6 +97,27 @@
           </div>
         </div>
 
+        <div class="khora-results reveal" aria-label="Resultados da Khora">
+          <div><strong>+1M</strong><span data-i18n="kr.1">visualizações desde o lançamento, em maio</span></div>
+          <div><strong>+5k €</strong><span data-i18n="kr.2">faturados nos primeiros meses</span></div>
+          <div><strong data-i18n="kr.3t">Esgotado</strong><span data-i18n="kr.3">stock vendido em lançamentos</span></div>
+        </div>
+
+        <div class="khora-case">
+          <div class="reveal">
+            <h4 data-i18n="kc.1t">O ponto de partida</h4>
+            <p data-i18n="kc.1">Em Portugal, quase não existiam marcas de roupa pensadas para quem vive a música eletrónica. Havia praticamente uma. Vi esse espaço por ocupar e criei a Khora do zero. Hoje competimos diretamente com a referência do nicho.</p>
+          </div>
+          <div class="reveal">
+            <h4 data-i18n="kc.2t">O que construí</h4>
+            <p data-i18n="kc.2">Tudo desde o primeiro dia: identidade, posicionamento e o lugar da marca no mercado. Depois, uma comunidade que confia na marca e se identifica com ela.</p>
+          </div>
+          <div class="reveal">
+            <h4 data-i18n="kc.3t">Como vendemos</h4>
+            <p data-i18n="kc.3">Comunidade primeiro. Falo todos os dias com quem nos segue, vou a festas vender e faço campanhas de Meta Ads. Hoje há pessoas que vêm ter connosco porque já nos conhecem das redes.</p>
+          </div>
+        </div>
+
         <div class="khora-gallery reveal">
           <figure class="g-a"><img src="/assets/khora/event-tshirt.jpg" alt="After Hours T-Shirt da Khora num evento" loading="lazy" width="800" height="1000" /></figure>
           <figure class="g-b"><img src="/assets/khora/event.jpg" alt="Evento de música eletrónica" loading="lazy" width="800" height="1060" /></figure>
@@ -119,10 +142,47 @@
       </div>
     </section>
 
+    <!-- SERVICES -->
+    <section class="section" id="servicos">
+      <div class="section-head reveal">
+        <span class="num">03</span>
+        <h2 data-i18n="sv.title">Serviços</h2>
+      </div>
+      <p class="sv-intro reveal" data-i18n-html="sv.intro">Ajudo marcas pequenas, sobretudo de moda, lifestyle e <span class="nowrap">e-commerce</span>, a ganhar presença e a vender mais. Faço por outras marcas o que fiz pela Khora.</p>
+      <div class="sv-grid">
+        <article class="sv-card reveal">
+          <p class="sv-type" data-i18n="sv.1type">Projeto pontual</p>
+          <h3 data-i18n="sv.1t">Auditoria de marca</h3>
+          <p data-i18n="sv.1">Uma análise completa à tua marca, com um plano claro do que mudar e por onde começar.</p>
+          <ul>
+            <li data-i18n="sv.1a">Análise das redes sociais e do conteúdo</li>
+            <li data-i18n="sv.1b">Posicionamento e concorrência</li>
+            <li data-i18n="sv.1c">Revisão do site ou loja online</li>
+            <li data-i18n="sv.1d">Plano de ação com prioridades</li>
+          </ul>
+        </article>
+        <article class="sv-card featured reveal">
+          <p class="sv-type" data-i18n="sv.2type">Acompanhamento mensal</p>
+          <h3 data-i18n="sv.2t">Gestão de redes sociais</h3>
+          <p data-i18n="sv.2">Trato das redes da tua marca de ponta a ponta, para construíres uma comunidade que compra.</p>
+          <ul>
+            <li data-i18n="sv.2a">Estratégia e calendário de conteúdo</li>
+            <li data-i18n="sv.2b">Criação e publicação de conteúdo</li>
+            <li data-i18n="sv.2c">Gestão e interação com a comunidade</li>
+            <li data-i18n="sv.2d">Campanhas de Meta Ads</li>
+            <li data-i18n="sv.2e">Relatório mensal de resultados</li>
+          </ul>
+        </article>
+      </div>
+      <div class="cta reveal">
+        <a class="btn primary" href="mailto:tiagomgoncalves2021@gmail.com?subject=Proposta%20de%20projeto" data-i18n="sv.cta">Pedir proposta</a>
+      </div>
+    </section>
+
     <!-- EXPERIENCE -->
     <section class="section" id="percurso">
       <div class="section-head reveal">
-        <span class="num">03</span>
+        <span class="num">04</span>
         <h2 data-i18n="exp.title">Experiência</h2>
       </div>
       <ol class="timeline">
@@ -173,7 +233,7 @@
     <section class="section split">
       <div>
         <div class="section-head reveal">
-          <span class="num">04</span>
+          <span class="num">05</span>
           <h2 data-i18n="edu.title">Formação</h2>
         </div>
         <ul class="edu">
@@ -201,14 +261,14 @@
       </div>
       <div>
         <div class="section-head reveal">
-          <span class="num">05</span>
+          <span class="num">06</span>
           <h2 data-i18n="skills.title">Ferramentas</h2>
         </div>
         <div class="skills reveal">
           <div>
-            <h4 data-i18n="skills.g1">Marketing &amp; CRM</h4>
+            <h4 data-i18n="skills.g1">Marketing, Ads &amp; CRM</h4>
             <ul class="tags">
-              <li>Salesforce</li><li>HubSpot</li><li>Mailchimp</li><li>Showpad</li>
+              <li>Meta Ads</li><li>Salesforce</li><li>HubSpot</li><li>Mailchimp</li><li>Showpad</li>
             </ul>
           </div>
           <div>
@@ -260,6 +320,6 @@
     <a href="#top" data-i18n="foot.top">Voltar ao topo ↑</a>
   </footer>
 
-  <script src="/script.js?v=12" defer></script>
+  <script src="/script.js?v=13" defer></script>
 </body>
 </html>
