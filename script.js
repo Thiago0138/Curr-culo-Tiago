@@ -8,6 +8,7 @@
     "kr.2": "in revenue in the first months",
     "kr.3t": "Sold out",
     "kr.3": "stock sold out on launches",
+    "kr.4": "active followers with real engagement",
     "kc.1t": "The starting point",
     "kc.1": "In Portugal, there were almost no clothing brands made for people who live electronic music. There was basically one. I saw an open space and built Khora from scratch. Today we compete directly with the niche's reference brand.",
     "kc.2t": "What I built",
