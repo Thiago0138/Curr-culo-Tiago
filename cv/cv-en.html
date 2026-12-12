@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CV Tiago Gonçalves</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+:root { --ink:#14120f; --cream:#f4efe6; --surface:#ebe4d7; --muted:#6b645a; --line:rgba(20,18,15,.14);
+        --accent:#b5532c; --blue:#2f6bff; --on-dark:#e9e2d4; --on-dark-muted:#a39b8d; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { width:210mm; height:297mm; }
+body { font-family:"Inter",sans-serif; font-size:8.1pt; line-height:1.4; color:var(--ink); background:var(--cream);
+       -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.page { display:grid; grid-template-columns:62mm 1fr; grid-template-rows:297mm; height:297mm; overflow:hidden; }
+ul { list-style:none; }
+.serif { font-family:"Fraunces",serif; }
+
+aside { background:var(--ink); color:var(--on-dark); padding:11mm 8mm 9mm 9mm; display:flex; flex-direction:column; gap:5.2mm; overflow:hidden; }
+.photo { width:38mm; height:46mm; border-radius:19mm 19mm 3mm 3mm; overflow:hidden; }
+.photo img { width:100%; height:100%; object-fit:cover; object-position:center 30%; }
+aside h3 { font-size:7pt; letter-spacing:.16em; text-transform:uppercase; color:#e08a62; font-weight:600; margin-bottom:2mm; }
+aside li { color:var(--on-dark); font-size:7.8pt; }
+.contact li { display:flex; flex-direction:column; margin-bottom:1.2mm; }
+.contact small { font-size:6.6pt; letter-spacing:.08em; text-transform:uppercase; color:var(--on-dark-muted); }
+.contact a { color:var(--on-dark); text-decoration:none; }
+.dots li { padding:.7mm 0; border-bottom:1px solid rgba(233,226,212,.12); }
+.chips { display:flex; flex-wrap:wrap; gap:1.2mm; }
+.chips li { font-size:7pt; border:1px solid rgba(233,226,212,.25); border-radius:99px; padding:.6mm 2.4mm; }
+.lang li { display:flex; justify-content:space-between; align-items:center; padding:.6mm 0; }
+.lang span { color:var(--on-dark-muted); font-size:7.6pt; }
+
+main { padding:12mm 12mm 8mm 10mm; overflow:hidden; display:flex; flex-direction:column; }
+.name { font-family:"Fraunces",serif; font-weight:500; font-size:30pt; line-height:.95; letter-spacing:-.02em; }
+.name em { font-style:italic; font-weight:300; color:var(--accent); }
+.role { margin-top:2.4mm; font-size:8pt; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:600; }
+section { margin-top:5mm; }
+h2 { font-family:"Fraunces",serif; font-weight:500; font-size:13pt; letter-spacing:-.01em; padding-bottom:1.2mm;
+     border-bottom:1px solid var(--line); margin-bottom:2.4mm; display:flex; align-items:baseline; gap:2.4mm; }
+h2 i { font-size:8.5pt; color:var(--accent); }
+.profile p { color:#3d3832; font-size:8.3pt; }
+
+.khora { background:var(--ink); color:var(--on-dark); border-radius:3mm; padding:3.6mm 4.6mm; margin-bottom:2.4mm; position:relative; overflow:hidden; }
+.khora::after { content:""; position:absolute; right:-18mm; top:-22mm; width:60mm; height:60mm; border-radius:50%;
+                background:radial-gradient(circle, rgba(47,107,255,.35), transparent 65%); }
+.job-head { display:flex; justify-content:space-between; align-items:baseline; gap:4mm; }
+.job-head h4 { font-family:"Fraunces",serif; font-weight:500; font-size:10.4pt; }
+.when { font-size:7.4pt; color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums; }
+.khora .when { color:var(--on-dark-muted); }
+.pos { font-size:7.8pt; font-weight:600; color:var(--accent); margin:.2mm 0 .9mm; }
+.khora .pos { color:#7fa2ff; }
+.khora ul { position:relative; z-index:1; }
+.khora li { padding-left:3.4mm; position:relative; color:#cfc8bb; margin-bottom:.5mm; }
+.khora li::before { content:"→"; position:absolute; left:0; color:#7fa2ff; font-size:7pt; top:.2mm; }
+.kpis { display:grid; grid-template-columns:repeat(4,1fr); margin-top:2.2mm; border-top:1px solid rgba(233,226,212,.16); position:relative; z-index:1; }
+.kpis div { padding-top:1.8mm; }
+.kpis div + div { padding-left:3mm; border-left:1px solid rgba(233,226,212,.16); }
+.kpis strong { display:block; font-family:"Fraunces",serif; font-weight:500; font-size:14pt; line-height:1; color:#fff; }
+.kpis span { font-size:6.8pt; color:var(--on-dark-muted); }
+
+.job { padding:1.7mm 0; border-bottom:1px solid var(--line); }
+.job:last-child { border-bottom:0; }
+.job p:last-child { color:#4a443d; }
+
+.edu li { display:grid; grid-template-columns:1fr auto; gap:0 4mm; padding:1.1mm 0; border-bottom:1px solid var(--line); }
+.edu li:last-child { border-bottom:0; }
+.edu strong { font-weight:600; font-size:8.6pt; }
+.edu small { grid-column:1; color:var(--muted); font-size:7.6pt; }
+.edu .when { grid-row:1; grid-column:2; }
+</style></head>
+<body><div class="page">
+<aside>
+  <div class="photo"><img src="../assets/tiago.jpg" alt=""></div>
+  <div class="contact"><h3>Contact</h3><ul>
+    <li><small>Email</small><a href="mailto:tiagomgoncalves2021@gmail.com">tiagomgoncalves2021@gmail.com</a></li>
+    <li><small>Tel.</small><a href="tel:+351925446214">+351 925 446 214</a></li>
+    <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/tiago-gon%C3%A7alves2024">in/tiago-gonçalves2024</a></li>
+    <li><small>Location</small>Lisbon, Portugal</li>
+  </ul></div>
+  <div><h3>Skills</h3><ul class="dots"><li>Social media management</li><li>Influencer marketing</li><li>Meta Ads</li><li>Content creation</li><li>Email marketing</li><li>Branding and positioning</li><li>E-commerce</li><li>Events</li></ul></div>
+  <div><h3>Tools</h3><ul class="chips"><li>Meta Ads</li><li>Canva</li><li>CapCut</li><li>WordPress</li><li>Mailchimp</li><li>HubSpot</li><li>Salesforce</li><li>Showpad</li><li>Excel</li><li>PowerPoint</li></ul></div>
+  <div><h3>Strengths</h3><ul class="chips"><li>Creativity and drive</li><li>Communication</li><li>Problem solving</li><li>Time management</li><li>Adaptability</li><li>Team spirit</li></ul></div>
+  <div><h3>Languages</h3><ul class="lang">
+    <li>Portuguese <span>Native</span></li><li>English <span>Upper intermediate</span></li></ul></div>
+</aside>
+<main>
+  <h1 class="name">Tiago<br><em>Gonçalves</em></h1>
+  <p class="role">Marketing &amp; Social Media</p>
+  <section class="profile"><h2><i>01</i>Profile</h2><p>Marketer with 5 years of experience and a master's in Marketing Management. I've worked in healthcare, retail, education and insurance, doing a bit of everything in each role. In 2025 I co-founded Khora, a Portuguese streetwear brand inspired by electronic music, where I handle it all: from brand and suppliers to social media, influencer marketing and sales.</p></section>
+  <section><h2><i>02</i>Experience</h2>
+    <div class="khora">
+      <div class="job-head"><h4>Khora Clothing</h4><span class="when">Jul 2025 - Present</span></div>
+      <p class="pos">Co-founder</p>
+      <ul><li>Built the brand from scratch with Sara Caldas: identity, positioning and market fit, in a niche barely explored in Portugal.</li><li>Suppliers and production, collection development and online store management.</li><li>Social media, content, influencer marketing and Meta Ads campaigns.</li><li>Community building and direct sales at events.</li></ul>
+      <div class="kpis"><div><strong>+1M</strong><span>views since May</span></div><div><strong>+200</strong><span>sales</span></div><div><strong>+€5k</strong><span>in the first months</span></div><div><strong>1,300</strong><span>active followers</span></div></div>
+    </div>
+    <div class="job"><div class="job-head"><h4>Belmonte Seguros e Benefícios</h4><span class="when">Jan 2025 - Jul 2025</span></div><p class="pos">Marketing and Operations</p><p>Social media, email marketing, events, website, campaigns and content creation. Client portfolio management, invoicing and payment control.</p></div><div class="job"><div class="job-head"><h4>ISCTE Executive Education</h4><span class="when">Mar 2024 - Dec 2024</span></div><p class="pos">Marketer</p><p>Social media, email marketing, event planning, website management and campaign preparation.</p></div><div class="job"><div class="job-head"><h4>Advanced Sterilization Products</h4><span class="when">Jan 2022 - Oct 2023</span></div><p class="pos">Marketing Assistant</p><p>Content review, campaigns, email marketing, social media, competitor analysis and event organisation.</p></div><div class="job"><div class="job-head"><h4>Staples Portugal</h4><span class="when">Mar 2021 - Jun 2021</span></div><p class="pos">Marketing Intern</p><p>Mobile app strategy, loyalty strategy and competitor analysis.</p></div>
+  </section>
+  <section><h2><i>03</i>Education</h2><ul class="edu"><li><strong>Master in Marketing Management</strong><span class="when">2021 - 2023</span><small>IPAM, Portuguese Institute of Marketing Administration</small></li><li><strong>Degree in Marketing Management</strong><span class="when">2018 - 2021</span><small>IPAM, Portuguese Institute of Marketing Administration</small></li><li><strong>Google AdWords Certificate</strong><span class="when">2020</span><small>Google</small></li><li><strong>PDEAD, Insurance Agent, Broker or Reinsurance Intermediary</strong><span class="when"></span><small>Life and Non-Life lines</small></li></ul></section>
+</main>
+</div></body></html>
